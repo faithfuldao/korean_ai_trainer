@@ -1,0 +1,10 @@
+fastapi          
+openai          
+langchain       
+langgraph       
+python-dotenv    
+deepgram-sdk    
+elevenlabs>=0.3.0      
+qdrant-client
+uvicorn
+pyaudio
